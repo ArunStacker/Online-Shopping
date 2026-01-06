@@ -1,0 +1,38 @@
+# Java and Maven
+/target/
+**/target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.class
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Java keystore files
+*.jks
+
+# Others
+*.war
+*.ear
+
+# Ignore NetBeans metadata
+nbproject/private/
